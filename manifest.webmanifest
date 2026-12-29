@@ -1,0 +1,12 @@
+{
+  "id": "./", "start_url": "./", "scope": "./",
+  "name": "Skipping Stones", "short_name": "Stones",
+  "description": "Write it on a stone. Throw it across the loch.",
+  "display": "standalone", "orientation": "portrait",
+  "background_color": "#aeb6b8", "theme_color": "#aeb6b8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
